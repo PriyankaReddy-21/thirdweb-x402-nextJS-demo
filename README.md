@@ -83,6 +83,7 @@ To integrate x402-based payment gating into a Next.js App Router application and
     - Funded with test ETH
 
 - Run the development server: `npm run dev`
+- Open http://localhost:3000 in your browser to view the app.
 
 ## 📚 Reference Documentation
 
